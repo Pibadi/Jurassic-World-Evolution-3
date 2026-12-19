@@ -1,0 +1,11 @@
+# Файлы игры и промежуточные данные сборки — не публикуются
+russian-translation/backup/
+russian-translation/data/en/
+russian-translation/out/
+russian-translation/work/
+russian-translation/state/
+russian-translation/release/
+russian-translation/tools/cobra-tools/
+russian-translation/tools/venv/
+__pycache__/
+*.pyc
